@@ -2,7 +2,7 @@ MAKEFLAGS += -s
 
 CC = gcc
 CFLAGS = -std=c2x
-LDFLAGS = -lncurses
+LDFLAGS = -lncursesw
 
 run:
 	$(MAKE) gol
